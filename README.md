@@ -29,11 +29,11 @@ Final-year Bachelor of IT student (GPA 3.8) at RMIT University Vietnam, speciali
 
 <div align="center">
 
-<!-- Main Stats Card (Alternative highly-stable server) -->
-<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api?username=zyrathant&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ffffff&text_color=a9b1d6&icon_color=a9b1d6&border_color=0b0b0c&hide_border=true" alt="Zyra's GitHub Stats" height="150" />
+<!-- Main Stats Card (Using the active extended mirror) -->
+<img src="https://github-stats-extended.vercel.app/api?username=zyrathant&show_icons=true&theme=dark&bg_color=0b0b0c&title_color=ffffff&text_color=a9b1d6&icon_color=a9b1d6&border_color=0b0b0c&hide_border=true" alt="Zyra's GitHub Stats" height="150" />
 
-<!-- Top Languages Card (Alternative highly-stable server) -->
-<img src="https://github-readme-stats-git-master-anuraghazra.vercel.app/api/top-langs/?username=zyrathant&layout=compact&theme=dark&bg_color=0b0b0c&title_color=ffffff&text_color=a9b1d6&border_color=0b0b0c&hide_border=true" alt="Zyra's Top Languages" height="150" />
+<!-- Top Languages Card (Using the active extended mirror) -->
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=zyrathant&layout=compact&theme=dark&bg_color=0b0b0c&title_color=ffffff&text_color=a9b1d6&border_color=0b0b0c&hide_border=true" alt="Zyra's Top Languages" height="150" />
 
 <br>
 
